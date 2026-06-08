@@ -1,0 +1,9 @@
+{
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "/",
+  "attachmentFolderPath": "attachments",
+  "useMarkdownLinks": true,
+  "showLineNumber": true,
+  "spellcheck": true
+}
